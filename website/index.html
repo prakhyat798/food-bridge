@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FoodBridge — Shared Food Rescue App</title>
+  <meta name="description" content="FoodBridge Global Aid Network — Rescuing surplus food, empowering communities, and feeding families with dignity.">
+  <link rel="icon" type="image/jpeg" href="assets/logo.jpg">
+
+  <!-- Google Fonts: DM Serif Display & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Background Watermarks & Map Pattern -->
+  <div class="bg-map-pattern"></div>
+  <div class="bg-continent-silhouette"></div>
+  <div class="bg-continent-right"></div>
+
+  <!-- Top Header / Navigation -->
+  <header class="site-header">
+    <div class="container header-container">
+      <a href="#hero" class="brand-wrapper">
+        <img src="assets/logo.jpg" alt="FoodBridge Logo" class="brand-logo-img">
+        <div class="brand-title">Food<span>Bridge</span></div>
+      </a>
+
+      <nav class="main-nav" aria-label="Main Menu">
+        <ul class="nav-menu">
+          <li><a href="#hero" class="nav-link-item active">HOME</a></li>
+          <li><a href="#programs" class="nav-link-item">PROGRAMS</a></li>
+          <li><a href="#about" class="nav-link-item">ABOUT</a></li>
+          <li><a href="#fundraiser" class="nav-link-item">HOW IT WORKS</a></li>
+          <li><a href="javascript:void(0)" onclick="openAppSimulatorModal()" class="nav-link-item">MOBILE APP</a></li>
+          <li><a href="#choices" class="nav-link-item">LIVE ACTIVITY</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-right">
+        <div class="header-phone">
+          <span class="phone-icon-pill">●</span>
+          <span>LIVE PROJECT DEMO</span>
+        </div>
+
+        <div class="header-icons">
+          <span style="cursor: pointer;" title="User Portal" onclick="openAppSimulatorModal()">👤</span>
+        </div>
+
+        <button class="btn-pill-amber" onclick="openPledgeDonationModal()">
+          DONATE NOW
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section (Exact Gainlove Staggered Diagonal Capsules Cluster) -->
+  <section class="hero-gainlove" id="hero">
+    <!-- Section-relative decorative dots -->
+    <div class="decor-dot dot-amber-hero-left"></div>
+    <div class="decor-dot dot-green-hero-top"></div>
+    <div class="decor-dot dot-blue-hero-mid"></div>
+    <div class="decor-dot dot-amber-hero-right"></div>
+    <div class="decor-dot dot-cyan-hero-bot"></div>
+
+    <div class="container">
+      <div class="hero-gainlove-grid">
+        <!-- Left Text Column -->
+        <div class="hero-text-col">
+          <div class="hero-badge-row">
+            <span class="hero-amber-dot"></span>
+            <span class="hero-badge-text">GLOBAL RESCUE ALLIANCE</span>
+          </div>
+
+          <h1 class="hero-headline-serif">
+            Justice<br>
+            begins where<br>
+            inequality<br>
+            ends
+          </h1>
+
+          <p class="hero-subparagraph">
+            We're building a world where everyone has the power to shape their lives. Through intelligent surplus food routing and volunteer logistics, we turn excess into dignity and hope.
+          </p>
+
+          <div class="hero-btn-row">
+            <button class="btn-pill-dark" onclick="openPledgeDonationModal()">
+              DONATE NOW
+            </button>
+            <button class="btn-pill-teal" onclick="openAppSimulatorModal()">
+              📱 OPEN LIVE APP
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Slanted Capsules Display -->
+        <div class="hero-capsule-display">
+          <div class="diagonal-cluster-container">
+            <!-- Capsule 1 -->
+            <div class="capsule-column capsule-col-1">
+              <img src="assets/program_1.jpg" alt="Food Relief Volunteer" class="capsule-inner-img">
+            </div>
+
+            <!-- Capsule 2 (Taller center focal capsule) -->
+            <div class="capsule-column capsule-col-2">
+              <img src="assets/portrait_child.jpg" alt="Smiling Child Portrait" class="capsule-inner-img">
+            </div>
+
+            <!-- Capsule 3 -->
+            <div class="capsule-column capsule-col-3">
+              <img src="assets/hero_photo.jpg" alt="Community Meal Sharing" class="capsule-inner-img">
+            </div>
+
+            <!-- Capsule 4 -->
+            <div class="capsule-column capsule-col-4">
+              <img src="assets/program_3.jpg" alt="Youth Volunteers" class="capsule-inner-img">
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: "Our Programs" (3-Card Layout matching Reference) -->
+  <section class="programs-section" id="programs">
+    <div class="container">
+      <div class="section-title-center">
+        <h2 class="section-heading-serif">Our Programs</h2>
+        <p class="section-subtext">
+          FoodBridge follows each rescue from a donor's post to an NGO's request and a rider's delivery.
+        </p>
+      </div>
+
+      <div class="programs-grid-3">
+        <!-- Card 1 -->
+        <div class="program-card">
+          <div class="program-img-box">
+            <img src="assets/program_1.jpg" alt="Food donation support" class="program-img">
+          </div>
+          <div class="program-card-body">
+            <div>
+              <h3 class="program-card-title">Surplus Food Donations</h3>
+              <p class="program-card-desc">
+                Donors post prepared meals, groceries, and packaged food with quantities and pickup details.
+              </p>
+            </div>
+            <button class="program-card-btn" onclick="openProgramDetails('anti-poverty')">
+              LEARN MORE
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="program-card">
+          <div class="program-img-box">
+            <img src="assets/program_2.jpg" alt="NGO meal requests" class="program-img">
+          </div>
+          <div class="program-card-body">
+            <div>
+              <h3 class="program-card-title">NGO Meal Requests</h3>
+              <p class="program-card-desc">
+                NGOs publish the meals they need and see when a donor matches an open request.
+              </p>
+            </div>
+            <button class="program-card-btn" onclick="openProgramDetails('family')">
+              LEARN MORE
+            </button>
+          </div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="program-card">
+          <div class="program-img-box">
+            <img src="assets/program_3.jpg" alt="Volunteer rider deliveries" class="program-img">
+          </div>
+          <div class="program-card-body">
+            <div>
+              <h3 class="program-card-title">Volunteer Rider Delivery</h3>
+              <p class="program-card-desc">
+                Riders accept available jobs and update pickup and delivery progress for everyone to follow.
+              </p>
+            </div>
+            <button class="program-card-btn" onclick="openProgramDetails('teen')">
+              LEARN MORE
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: "Welcome to the FoodBridge Global aid network" -->
+  <section class="welcome-aid-section" id="about">
+    <div class="container">
+      <div class="welcome-aid-box">
+        <span class="section-label-amber">ABOUT US</span>
+        <h2 class="section-heading-serif">A connected food rescue workflow</h2>
+        <p>
+          FoodBridge is a project that helps connect available food with local needs. Its donor, NGO, and rider screens use one Supabase database. A record created on the website can be seen in the app, and updates made in the app appear here.
+        </p>
+
+        <div class="welcome-btns-row">
+          <button class="btn-pill-teal" onclick="openAppSimulatorModal()">
+            GET INVOLVED
+          </button>
+          <button class="btn-pill-dark" onclick="openPledgeDonationModal()">
+            DONATE NOW
+          </button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: Fundraiser Split with Overlapping Circular Collages -->
+  <section class="fundraiser-split-section" id="fundraiser">
+    <div class="container">
+      <div class="fundraiser-grid">
+        <!-- Left Overlapping Circular Photos -->
+        <div class="circle-collage-container">
+          <div class="circle-bg-ring"></div>
+          
+          <div class="circle-img-large">
+            <img src="assets/portrait_child.jpg" alt="Hopeful Community Child">
+          </div>
+
+          <div class="circle-img-medium">
+            <img src="assets/hero_photo.jpg" alt="Community Meal Table">
+          </div>
+
+          <div class="circle-img-small">
+            <img src="assets/program_1.jpg" alt="Meal Volunteer Support">
+          </div>
+        </div>
+
+        <!-- Right Fundraiser Text -->
+        <div class="fundraiser-content">
+          <span class="section-label-amber">FOOD RESCUE SHOWCASE</span>
+          <h2 class="fundraiser-title-serif">Connect surplus food with community needs</h2>
+          <div class="fundraiser-lead">Post a donation, match an open NGO request, and follow its delivery in the shared app.</div>
+          
+          <p class="fundraiser-body">
+            FoodBridge brings donors, NGOs, and volunteer riders into one workflow. The website and app use the same live records, so a donation posted here appears in the app and delivery updates appear on the website.
+          </p>
+
+          <div class="fundraiser-meta-bar">
+            <div>
+              <div class="count">LIVE</div>
+              <div class="text">Shared Supabase Records</div>
+            </div>
+            <div style="width: 1px; height: 36px; background: var(--border-light); margin: 0 12px;"></div>
+            <div>
+              <div class="count" style="color: var(--color-accent-amber);">3</div>
+              <div class="text">Connected User Roles</div>
+            </div>
+          </div>
+
+          <a href="javascript:void(0)" onclick="openPledgeDonationModal()" class="fundraiser-link-action">
+            <span>Learn More and Join the Movement</span>
+            <span>→</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Section: "Give a future full of choices" + Category Tabs -->
+  <section class="pillars-category-section" id="choices">
+    <div class="container">
+      <div class="section-title-center">
+        <span class="section-label-amber">OUR PILLARS</span>
+        <h2 class="section-heading-serif">Give a future full of choices</h2>
+        <p class="section-subtext">Every child and every family deserves a healthy start with wholesome nutrition.</p>
+      </div>
+
+      <div class="category-icon-nav">
+        <div class="cat-nav-item active" onclick="setCategoryPillar('health', this)">
+          <div class="cat-nav-icon">🍲</div>
+          <span class="cat-nav-label">Nutrition</span>
+        </div>
+        <div class="cat-nav-item" onclick="setCategoryPillar('education', this)">
+          <div class="cat-nav-icon">📚</div>
+          <span class="cat-nav-label">Education</span>
+        </div>
+        <div class="cat-nav-item" onclick="setCategoryPillar('protection', this)">
+          <div class="cat-nav-icon">🛡️</div>
+          <span class="cat-nav-label">Protection</span>
+        </div>
+        <div class="cat-nav-item" onclick="setCategoryPillar('emergency', this)">
+          <div class="cat-nav-icon">🚨</div>
+          <span class="cat-nav-label">Emergency Aid</span>
+        </div>
+      </div>
+
+      <!-- App Connect Banner (Connecting the Flutter Mobile App) -->
+      <div class="app-connect-bar">
+        <div class="app-connect-text">
+          <h3>FoodBridge App & Website</h3>
+          <p>
+            Sign in with the same FoodBridge email account to share donations, NGO requests, and rider delivery status across both apps.
+          </p>
+          <p id="websiteAuthStatus" style="font-size:.85rem; margin-top:8px;">Checking shared data connection…</p>
+        </div>
+        <div class="app-connect-actions">
+          <button class="btn-pill-teal" id="websiteSignInButton" onclick="openPledgeDonationModal()">
+            🔄 SIGN IN & SYNC
+          </button>
+          <button class="btn-pill-teal" id="websiteSignOutButton" onclick="signOutFoodBridgeWebsite();" hidden>
+            SIGN OUT
+          </button>
+          <button class="btn-pill-amber" onclick="openAppSimulatorModal()">
+            📱 OPEN LIVE APP
+          </button>
+          <a class="btn-pill-teal" href="downloads/FoodBridge.apk" download="FoodBridge.apk">
+            ⬇️ DOWNLOAD APK
+          </a>
+        </div>
+      </div>
+      <div style="margin-top:24px;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;">
+          <div>
+            <h3>Shared FoodBridge Activity</h3>
+            <small id="liveSyncTimestamp" style="color:var(--text-body);"></small>
+          </div>
+          <button type="button" class="btn-pill-teal" style="padding:8px 16px;font-size:.8rem;" onclick="window.foodBridgeLive?.refreshSharedFeed?.()">↻ REFRESH SYNC</button>
+        </div>
+        <div id="liveSyncFeed" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px;margin-top:12px;">
+          <p>Sign in to load shared donations, NGO requests, and rider jobs from Supabase.</p>
+        </div>
+      </div>
+      <div class="ws-section">
+        <h3>My FoodBridge Workspace</h3>
+        <p class="ws-intro">Everything you do here appears in the mobile app within seconds, and the other way round.</p>
+        <p id="workspaceMessage" role="status" aria-live="polite"></p>
+        <div id="workspacePanel">
+          <p>Sign in to post, match and deliver food from the website.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer (Clean Gainlove Style) -->
+  <footer class="gainlove-footer" id="footer">
+    <div class="container">
+      <div class="footer-top-row">
+        <div>
+          <div class="brand-wrapper" style="margin-bottom: 16px; margin-right: 0;">
+            <img src="assets/logo.jpg" alt="FoodBridge" class="brand-logo-img">
+            <div class="footer-brand-title">Food<span>Bridge</span></div>
+          </div>
+          <p style="color: var(--text-body); max-width: 320px; font-size: 0.9rem; line-height: 1.7;">
+            FoodBridge Global Aid Network is committed to wiping out food insecurity and establishing dignified meal access for every community member.
+          </p>
+        </div>
+
+        <div>
+          <div class="footer-col-title">QUICK LINKS</div>
+          <ul class="footer-link-list">
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#programs">Our Programs</a></li>
+            <li><a href="#about">About FoodBridge</a></li>
+            <li><a href="#fundraiser">How It Works</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">PROGRAMS</div>
+          <ul class="footer-link-list">
+            <li><a href="#programs">Food Donations</a></li>
+            <li><a href="#programs">NGO Requests</a></li>
+            <li><a href="#programs">Rider Deliveries</a></li>
+            <li><a href="javascript:void(0)" onclick="openAppSimulatorModal()">Rider Dispatch Console</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">EXPLORE</div>
+          <ul class="footer-link-list">
+            <li><a href="#choices">View shared activity</a></li>
+            <li><a href="javascript:void(0)" onclick="openAppSimulatorModal()">Open the live app</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom-copy">
+        <div>© 2026 FoodBridge Global Aid Network. All Rights Reserved.</div>
+        <div>Justice begins where inequality ends.</div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modal: Interactive Flutter App Simulator -->
+  <div class="sim-drawer-modal" id="appSimulatorModal">
+    <div class="sim-drawer-dialog">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 24px; padding-bottom: 16px; border-bottom: 1px solid var(--border-light);">
+        <div>
+          <span class="section-label-amber">LIVE FLUTTER SIMULATOR</span>
+          <h3 style="font-family: var(--font-serif); font-size: 1.8rem; margin-top: 4px;">FoodBridge Mobile Application</h3>
+        </div>
+        <button onclick="closeAppSimulatorModal()" style="font-size: 1.6rem; color: var(--text-dark); cursor: pointer; padding: 4px 10px;">✕</button>
+      </div>
+
+      <div class="sim-dialog-grid">
+        <!-- Left Role Controls -->
+        <div>
+          <p style="font-size: 0.95rem; color: var(--text-body); margin-bottom: 18px;">
+            Select a role to test the mobile app interface built with Flutter & Riverpod:
+          </p>
+
+          <div style="display: flex; gap: 8px; margin-bottom: 24px;">
+            <button id="simRoleDonor" class="btn-pill-dark" style="flex: 1; padding: 10px;" onclick="setModalSimRole('donor')">💙 Donor</button>
+            <button id="simRoleNgo" class="btn-pill-teal" style="flex: 1; padding: 10px;" onclick="setModalSimRole('ngo')">💚 NGO</button>
+            <button id="simRoleRider" class="btn-pill-amber" style="flex: 1; padding: 10px;" onclick="setModalSimRole('rider')">💛 Rider</button>
+          </div>
+
+          <div id="simRoleDetailsBox" style="background: var(--bg-subtle); padding: 20px; border-radius: var(--radius-md); font-size: 0.9rem; line-height: 1.6;">
+            <!-- Dynamic info injected by js -->
+          </div>
+
+          <div style="margin-top: 24px;">
+            <button class="btn-pill-dark" style="width: 100%;" onclick="simulateActiveAction()">
+              ⚡ Trigger State Transition
+            </button>
+          </div>
+        </div>
+
+        <!-- Right Simulated Mobile Screen -->
+        <div style="background: #0F172A; color: #FFF; border-radius: 36px; padding: 24px 20px; box-shadow: 0 15px 40px rgba(0,0,0,0.25); border: 8px solid #1E293B; min-height: 480px;">
+          <div style="display: flex; justify-content: space-between; font-size: 0.75rem; color: #94A3B8; margin-bottom: 14px;">
+            <span>9:41</span>
+            <span id="simActiveRoleTag" style="color: #60A5FA; font-weight: 700;">● Donor Mode</span>
+            <span>5G 🔋</span>
+          </div>
+
+          <div id="modalPhoneScreenContent">
+            <!-- Injected by js -->
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Modal: Pledge Donation -->
+  <div class="sim-drawer-modal" id="pledgeModal">
+    <div class="sim-drawer-dialog" style="max-width: 520px;">
+      <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 20px;">
+        <h3 style="font-family: var(--font-serif); font-size: 1.6rem;">Pledge Surplus Donation</h3>
+        <button onclick="closePledgeModal()" style="font-size: 1.4rem;">✕</button>
+      </div>
+
+      <form onsubmit="handlePledgeSubmit(event)">
+        <div id="websiteAuthPanel" style="padding:14px;margin-bottom:18px;border:1px solid var(--border-light);border-radius:12px;">
+          <strong id="websiteAuthHeading">Sign in with your FoodBridge account</strong>
+          <p id="websiteAuthIntro" style="font-size:.85rem;margin:6px 0 12px;">Use the same email and role as the mobile app.</p>
+          <label for="websiteRole">Role</label>
+          <select id="websiteRole" style="width:100%;padding:10px;margin:6px 0 10px;">
+            <option value="donor">Donor</option><option value="ngo">NGO</option><option value="rider">Rider</option>
+          </select>
+          <div id="websiteSignupName" hidden>
+            <label for="websiteFullName">Full name</label>
+            <input id="websiteFullName" type="text" autocomplete="name" placeholder="Your name" style="width:100%;padding:10px;margin:6px 0 10px;">
+          </div>
+          <label for="websiteEmail">Email address</label>
+          <input id="websiteEmail" type="email" autocomplete="email" placeholder="you@example.com" required style="width:100%;padding:10px;margin:6px 0 10px;">
+          <label for="websitePassword">Password</label>
+          <input id="websitePassword" type="password" autocomplete="current-password" minlength="6" required style="width:100%;padding:10px;margin:6px 0 10px;">
+          <div id="websiteSignupConfirm" hidden>
+            <label for="websiteConfirmPassword">Confirm password</label>
+            <input id="websiteConfirmPassword" type="password" autocomplete="new-password" style="width:100%;padding:10px;margin:6px 0 10px;">
+          </div>
+          <button type="button" class="btn-pill-teal" id="websiteSignInAction" onclick="signInFromWebsite()" style="width:100%;">SIGN IN</button>
+          <button type="button" class="btn-pill-teal" id="websiteSignupAction" onclick="showWebsiteSignup()" style="width:100%;margin-top:8px;">CREATE AN ACCOUNT</button>
+          <button type="button" class="btn-pill-teal" id="websiteCreateAction" onclick="createAccountFromWebsite()" style="width:100%;margin-top:8px;" hidden>COMPLETE SIGN UP</button>
+          <button type="button" id="websiteBackToSignIn" onclick="showWebsiteSignIn()" style="width:100%;margin-top:8px;" hidden>Already have an account? Sign in</button>
+          <button type="button" id="websiteResendEmailAction" onclick="window.resendFoodBridgeWebsiteEmail?.()" style="width:100%;margin-top:8px;" hidden>Resend confirmation email</button>
+          <p id="websiteAuthMessage" role="status" style="font-size:.85rem;margin:8px 0 0;"></p>
+        </div>
+        <div style="margin-bottom:14px;">
+          <label for="pledgeQuantity">Quantity</label>
+          <input type="number" id="pledgeQuantity" min="1" value="5" required style="width:100%;padding:12px;margin-top:6px;">
+        </div>
+        <div style="margin-bottom:14px;">
+          <label for="pledgeServings">Estimated servings</label>
+          <input type="number" id="pledgeServings" min="1" value="30" required style="width:100%;padding:12px;margin-top:6px;">
+        </div>
+        <div style="margin-bottom: 14px;">
+          <label for="pledgeFoodName" style="font-size: 0.85rem; font-weight: 700; display: block; margin-bottom: 6px;">Food Item Description</label>
+          <input type="text" id="pledgeFoodName" style="width: 100%; padding: 12px; border: 1px solid var(--border-light); border-radius: 8px; font-family: inherit;" placeholder="e.g. 50 Fresh Cooked Meal Packets" required>
+        </div>
+
+        <div style="margin-bottom: 14px;">
+          <label for="pledgeCategory" style="font-size: 0.85rem; font-weight: 700; display: block; margin-bottom: 6px;">Food Category</label>
+          <select id="pledgeCategory" style="width: 100%; padding: 12px; border: 1px solid var(--border-light); border-radius: 8px; font-family: inherit;">
+            <option value="Cooked Meals">Cooked Meals</option>
+            <option value="Raw Ingredients">Raw Ingredients</option>
+            <option value="Packaged Food">Packaged Food</option>
+          </select>
+        </div>
+
+        <div style="margin-bottom: 14px;">
+          <label for="pledgeUnit">Quantity unit</label>
+          <select id="pledgeUnit" style="width:100%;padding:12px;margin-top:6px;">
+            <option value="kg">kg</option><option value="servings">servings</option><option value="boxes">boxes</option><option value="items">items</option>
+          </select>
+        </div>
+        <p style="font-size:.82rem;margin-bottom:18px;">This saves a pending donation. Match it with an open NGO request from the donor app.</p>
+        <button type="submit" class="btn-pill-amber" style="width: 100%;">
+          POST DONATION
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Scripts -->
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="js/supabase-config.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/app.js"></script>
+  <script src="js/live-data.js"></script>
+  <script src="js/workspace.js"></script>
+</body>
+</html>
